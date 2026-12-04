@@ -2,14 +2,14 @@ name: stats_course
 channels:
   - conda-forge
 dependencies:
-  - python
+  - python==3.12
   - numpy
   - scipy
   - matplotlib
   - astropy
   - pandas
   - emcee
-  - jax
+  - jax==0.4.35
   - flax
   - jaxopt
   - optax
@@ -24,4 +24,4 @@ dependencies:
   - pytorch
   - pip
   - pip:
-    - tensorflow-probability[jax]
+    - tensorflow-probability[jax]==0.25.0
